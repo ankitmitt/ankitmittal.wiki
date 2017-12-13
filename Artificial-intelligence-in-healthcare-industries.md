@@ -7,7 +7,3 @@ Actually, the NHS has as of late propelled a talk bot to help breastfeeding mums
 Start4Life, the NHS's moment data benefit for new mums, trusts its recently propelled Breastfeeding Friend (or BFF) will offer help and replies to any breastfeeding questions moms may have. The bot - which is open through Facebook Messenger and accessible to give every minute of every day bolster - will address concerns, for example, regardless of whether babies are getting the important supplements from breastfeeding and how to guarantee they're getting the perfect measure of drain. 
 
 This move will furnish moms with access to essential data and bolster whatever season of day, while guaranteeing operators on helplines, for example, NHS 111 can concentrate on more prompt and inwardly difficult demands and calls for medicinal help.
-
-# AI and Payments. 
-
-"There are numerous definitions that individuals utilize, however the one that appears to reverberate best with how AI innovations are utilized as a part of the installments business addresses the capacity of calculations to learn and modify in light of changes over the installments biological community. This is conceivable, to some degree, due to the criticism circle innate in installments. Awful exchanges at the guarantor level are accounted for back to the system, as determined by the working standards, where they can bolster the hazard scoring calculations. Terrible exchanges at the shipper level, for instance, get revealed back to the trader as chargebacks." PaymentsView, Nov 2016
