@@ -28,7 +28,7 @@ Windows 10 Activation Key is the honest to goodness permit for Windows 10 Educat
 ## Why Download:
 
 * Easier, quicker and more efficient to get the Windows 10 installation file( ISO, EXE, DMG), Download only takes a little time, No need to wait for goods Arrivals.
-* You will get [https://www.key1024.com/microsoft-windows/windows-10-product-key/](100% working windows 10 product keys with low cost)
+* You will get [100% working windows 10 product keys with low cost](https://www.key1024.com/microsoft-windows/windows-10-product-key/)
 * Avoid shipping, safer than buying a fake retail box.
 * Save for your pocket!
 
